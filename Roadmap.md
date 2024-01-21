@@ -41,3 +41,5 @@
     - Color sensor / distance sensor?
 - Clean up old code
 - Remove components
+- Custom LED lights in autonomous and teleop
+- Document overview of changes in between competitions
