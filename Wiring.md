@@ -1,0 +1,3 @@
+This is the wiring specification for connecting all of the hardware components to the control hub.
+
+TODO :)
