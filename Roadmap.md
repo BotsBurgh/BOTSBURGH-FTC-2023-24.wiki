@@ -21,7 +21,7 @@
 
 - [ ] Claw that carries two pixels, drop one at a time (Cadence)
 - [ ] Rewrite autonomous, part by part testing (BD)
-- [ ] Github wiki to document
+- [x] Github wiki to document
 - [ ] Drone launching (Vif)
 - [ ] Practice (Vif)
 - [ ] Control award submission, well thought through
@@ -43,3 +43,4 @@
 - [x] Remove components
 - [ ] Custom LED lights in autonomous and teleop
 - [ ] Document overview of changes in between competitions
+- [ ] Document `RobotConfig` properties
