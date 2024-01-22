@@ -1,7 +1,7 @@
 - [Home](Home)
 - [Roadmap](Roadmap)
 
-## Specifications
+# Specifications
 
 - [Hardware](Hardware)
 - [Wiring](Wiring)
