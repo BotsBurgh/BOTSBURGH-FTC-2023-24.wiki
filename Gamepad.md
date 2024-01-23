@@ -14,5 +14,4 @@ This is the gamepad specification for driving the robot in [`TeleOpMain`](https:
 |Move Slide Down|Down DPad|
 |Lock Slide|Left DPad|
 |Unlock Slide|Right DPad|
-|Switch to Box Axis|X|
-|Switch to Plow Axis|Y|
+|Release Drone|X && Y|
