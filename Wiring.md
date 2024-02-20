@@ -13,4 +13,8 @@ This is the wiring specification for connecting all of the hardware components t
 
 |Port|Servo|
 |-|-|
-|0|Drone Pin|
+|0|Drone Left|
+|1|Drone Right|
+|2|Claw Left|
+|3|Claw Right|
+|4|Claw Oscillator|
