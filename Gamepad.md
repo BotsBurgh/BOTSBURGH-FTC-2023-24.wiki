@@ -7,5 +7,7 @@ This is the gamepad specification for driving the robot in [`TeleOpMain`](https:
 |Driving / Strafing|Left Joystick|
 |Rotation|Right Joystick|
 |Move Hook|A / B|
+|Lock Hook|DPad Left|
+|Unlock Hook|DPad Right|
 |Place Pixel||
 |Release Drone|X + Y|
