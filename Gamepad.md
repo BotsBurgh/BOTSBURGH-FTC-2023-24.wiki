@@ -6,12 +6,6 @@ This is the gamepad specification for driving the robot in [`TeleOpMain`](https:
 |-|-|
 |Driving / Strafing|Left Joystick|
 |Rotation|Right Joystick|
-|Grip with Box|Left Bumper|
-|Ungrip with Box|Right Bumper|
-|Drop Box|A|
-|Pick Up Box|B|
-|Move Slide Up|Up DPad|
-|Move Slide Down|Down DPad|
-|Lock Slide|Left DPad|
-|Unlock Slide|Right DPad|
-|Release Drone|X && Y|
+|Move Hook|A / B|
+|Place Pixel||
+|Release Drone|X + Y|
