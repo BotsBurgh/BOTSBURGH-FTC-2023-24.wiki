@@ -15,3 +15,9 @@ This is the wiring specification for connecting all of the hardware components t
 |-|-|
 |0|Pixel Placer|
 |1|Drone Hook|
+
+# USB
+
+|Port|Device|
+|-|-|
+|USB 3.0|Camera|
