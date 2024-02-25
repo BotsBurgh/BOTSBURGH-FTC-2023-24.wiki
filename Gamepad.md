@@ -9,6 +9,7 @@ This is the gamepad specification for driving the robot in [`TeleOpMain`](https:
 |Move Hook|A / B|
 |Enable Hook Hanging|DPad Left|
 |Disable Hook Hanging|DPad Right|
-|Place Pixel||
+|Place Pixel|DPad Up|
+|Reset Pixel Placer|DPad Down|
 |Release Drone|X + Y|
 |Reset Drone|Y|
